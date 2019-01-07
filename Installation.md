@@ -39,6 +39,25 @@ cd php-opencv && phpize && ./configure --with-php-config=/usr/bin/php-config && 
 echo "extension=opencv.so" > /etc/php/7.2/cli/conf.d/opencv.ini
 ```
 
+### Installation on centos 7.5 from sources (approximately 30 minutes):
+```
+yum install -y epel-release http://rpms.remirepo.net/enterprise/remi-release-7.rpm && \
+yum-config-manager --enable remi-php70 && \
+yum install -y php-cli wget git php-devel make cmake gcc gcc-c++ phpconfig rpm-build rpmdevtools && \
+git clone https://github.com/opencv/opencv_contrib.git && git clone https://github.com/opencv/opencv.git && \
+cd opencv_contrib && git checkout 3.4 && cd ../opencv && git checkout 3.4 && \
+cd .. && mkdir build && cd build && \
+cmake -D CMAKE_BUILD_TYPE=RELEASE -D CMAKE_INSTALL_PREFIX=/usr/local -D OPENCV_EXTRA_MODULES_PATH=../opencv_contrib/modules ../opencv && \
+make -j6 && make install && cd ../..  && \
+echo "/usr/local/lib64" > /etc/ld.so.conf.d/opencv.conf && ldconfig && \
+yum -y install centos-release-scl && yum makecache && yum -y install devtoolset-7-gcc devtoolset-7-gcc-c++ && \
+scl enable devtoolset-7 bash && \
+export PKG_CONFIG=/usr/bin/pkg-config && export PKG_CONFIG_PATH=/usr/local/lib64/pkgconfig && \
+git clone https://github.com/php-opencv/php-opencv.git && \
+cd php-opencv && phpize && ./configure --with-php-config=/usr/bin/php-config && make && make install && \
+echo "extension=opencv.so" > /etc/php.d/opencv.ini
+```
+
 #### installation of php-opencv-examples
 ```
 git clone https://github.com/php-opencv/php-opencv-examples.git && cd php-opencv-examples

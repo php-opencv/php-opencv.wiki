@@ -3,7 +3,9 @@
 apt update && apt install -y wget && \
 wget https://raw.githubusercontent.com/php-opencv/php-opencv-packages/master/opencv_4.0.1_amd64.deb && dpkg -i opencv_4.0.1_amd64.deb && rm opencv_4.0.1_amd64.deb && \
 wget https://raw.githubusercontent.com/php-opencv/php-opencv-packages/master/php-opencv_7.2-4.0.1_amd64.deb && dpkg -i php-opencv_7.2-4.0.1_amd64.deb && rm php-opencv_7.2-4.0.1_amd64.deb && \
-echo "extension=opencv.so" > /etc/php/7.2/cli/conf.d/opencv.ini
+echo "extension=opencv.so" > /etc/php/7.2/cli/conf.d/opencv.ini && \
+echo "extension=opencv.so" > /etc/php/7.2/fpm/conf.d/opencv.ini && \
+echo "extension=opencv.so" > /etc/php/7.2/apache2/conf.d/opencv.ini
 ```
 
 ### Installation on ubuntu 17.10 from packages (approximately 1 minute):
@@ -11,7 +13,9 @@ echo "extension=opencv.so" > /etc/php/7.2/cli/conf.d/opencv.ini
 apt update && apt install -y wget && \
 wget https://raw.githubusercontent.com/php-opencv/php-opencv-packages/master/opencv_3.4_amd64.deb && dpkg -i opencv_3.4_amd64.deb && rm opencv_3.4_amd64.deb && \
 wget https://raw.githubusercontent.com/php-opencv/php-opencv-packages/master/php-opencv_7.1-3.4_amd64.deb && dpkg -i php-opencv_7.1-3.4_amd64.deb && rm php-opencv_7.1-3.4_amd64.deb && \
-echo "extension=opencv.so" > /etc/php/7.1/cli/conf.d/opencv.ini
+echo "extension=opencv.so" > /etc/php/7.1/cli/conf.d/opencv.ini && \
+echo "extension=opencv.so" > /etc/php/7.1/fpm/conf.d/opencv.ini && \
+echo "extension=opencv.so" > /etc/php/7.1/apache2/conf.d/opencv.ini
 ```
 
 ### Installation on ubuntu 18.04 from sources (approximately 30 minutes):
@@ -27,7 +31,9 @@ ldconfig && \
 cd ../..  && \
 git clone https://github.com/php-opencv/php-opencv.git && \
 cd php-opencv && phpize && ./configure --with-php-config=/usr/bin/php-config && make && make install && \
-echo "extension=opencv.so" > /etc/php/7.2/cli/conf.d/opencv.ini
+echo "extension=opencv.so" > /etc/php/7.2/cli/conf.d/opencv.ini && \
+echo "extension=opencv.so" > /etc/php/7.2/fpm/conf.d/opencv.ini && \
+echo "extension=opencv.so" > /etc/php/7.2/apache2/conf.d/opencv.ini
 ```
 
 ### Hybrid installation on ubuntu 18.04: opencv from packages and php-opencv from sources (approximately 5 minutes):
@@ -36,7 +42,9 @@ wget https://raw.githubusercontent.com/php-opencv/php-opencv-packages/master/ope
 apt update && apt install -y pkg-config cmake git php-cli php-dev && \
 git clone https://github.com/php-opencv/php-opencv.git && \
 cd php-opencv && phpize && ./configure --with-php-config=/usr/bin/php-config && make && make install && \
-echo "extension=opencv.so" > /etc/php/7.2/cli/conf.d/opencv.ini
+echo "extension=opencv.so" > /etc/php/7.2/cli/conf.d/opencv.ini && \
+echo "extension=opencv.so" > /etc/php/7.2/fpm/conf.d/opencv.ini && \
+echo "extension=opencv.so" > /etc/php/7.2/apache2/conf.d/opencv.ini
 ```
 
 ### Installation on centos 7.5 from sources (approximately 30 minutes):

@@ -20,6 +20,7 @@ echo "extension=opencv.so" > /etc/php/7.4/apache2/conf.d/opencv.ini
 branches:
 master - for php 8.0
 php7.4 - for php 7.4
+php7.3 - for php 7.3
 ```
 
 ### Installation on ubuntu 20.10 (php 8.0) from sources:

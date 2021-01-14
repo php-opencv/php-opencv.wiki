@@ -36,6 +36,13 @@ git clone https://github.com/php-opencv/php-opencv.git
 cd php-opencv && git checkout php7.4 && phpize && ./configure --with-php-config=/usr/bin/php-config && make && make install
 ```
 
+### Installation on ubuntu 20.10 (php 7.3) from sources:
+```
+apt update && apt install -y pkg-config cmake git php-dev
+git clone https://github.com/php-opencv/php-opencv.git
+cd php-opencv && git checkout php7.3 && phpize && ./configure --with-php-config=/usr/bin/php-config && make && make install
+```
+
 ### Installation on ubuntu 20.10 (php 8.0) from packages:
 ```
 apt update && apt install -y wget && \

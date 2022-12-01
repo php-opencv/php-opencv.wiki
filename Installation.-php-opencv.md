@@ -22,6 +22,9 @@ echo "extension=opencv.so" > /etc/php/8.1/fpm/conf.d/opencv.ini
 echo "extension=opencv.so" > /etc/php/8.1/apache2/conf.d/opencv.ini
 ```
 
+### Installation from buit packages:
+https://github.com/php-opencv/php-opencv-packages
+
 ### Installation on ubuntu 22.04 (php 8.2) from sources:
 ```
 apt update && apt install -y pkg-config cmake git php-dev

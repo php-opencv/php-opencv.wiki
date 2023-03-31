@@ -1,15 +1,15 @@
 ### Installation on ubuntu 20.10 (php 8.0) from packages:
 ```
 apt update && apt install -y wget && \
-wget https://raw.githubusercontent.com/php-opencv/php-opencv-packages/master/opencv_4.5.0_amd64.deb && dpkg -i opencv_4.5.0_amd64.deb && rm opencv_4.5.0_amd64.deb && \
-wget https://raw.githubusercontent.com/php-opencv/php-opencv-packages/master/php-opencv_8.0-4.5.0_amd64.deb && dpkg -i php-opencv_8.0-4.5.0_amd64.deb && rm php-opencv_8.0-4.5.0_amd64.deb
+wget https://raw.githubusercontent.com/php-opencv/php-opencv-packages/master/opencv_4.5.5_amd64.deb && dpkg -i opencv_4.5.5_amd64.deb && rm opencv_4.5.5_amd64.deb && \
+wget https://raw.githubusercontent.com/php-opencv/php-opencv-packages/master/php-opencv_8.0-4.5.5_amd64.deb && dpkg -i php-opencv_8.0-4.5.5_amd64.deb && rm php-opencv_8.0-4.5.5_amd64.deb
 ```
 
 ### Installation on ubuntu 20.10 (php 7.4) from packages:
 ```
 apt update && apt install -y wget && \
-wget https://raw.githubusercontent.com/php-opencv/php-opencv-packages/master/opencv_4.5.0_amd64.deb && dpkg -i opencv_4.5.0_amd64.deb && rm opencv_4.5.0_amd64.deb && \
-wget https://raw.githubusercontent.com/php-opencv/php-opencv-packages/master/php-opencv_7.4-4.5.0_amd64.deb && dpkg -i php-opencv_7.4-4.5.0_amd64.deb && rm php-opencv_7.4-4.5.0_amd64.deb
+wget https://raw.githubusercontent.com/php-opencv/php-opencv-packages/master/opencv_4.5.5_amd64.deb && dpkg -i opencv_4.5.5_amd64.deb && rm opencv_4.5.5_amd64.deb && \
+wget https://raw.githubusercontent.com/php-opencv/php-opencv-packages/master/php-opencv_7.4-4.5.5_amd64.deb && dpkg -i php-opencv_7.4-4.5.5_amd64.deb && rm php-opencv_7.4-4.5.5_amd64.deb
 ```
 
 ### Installation on ubuntu 18.04 from packages:

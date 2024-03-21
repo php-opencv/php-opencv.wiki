@@ -22,7 +22,7 @@ echo "extension=opencv.so" > /etc/php/8.1/fpm/conf.d/opencv.ini
 echo "extension=opencv.so" > /etc/php/8.1/apache2/conf.d/opencv.ini
 ```
 
-### Installation from buit packages:
+### Installation from built packages:
 https://github.com/php-opencv/php-opencv-packages
 
 ### Installation via docker:
